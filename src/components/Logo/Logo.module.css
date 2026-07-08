@@ -1,0 +1,31 @@
+.logo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 720 / 695;
+  background-color: var(--oxblood);
+  -webkit-mask: url("/logotipo.svg") center / contain no-repeat;
+  mask: url("/logotipo.svg") center / contain no-repeat;
+  transform-origin: center;
+  animation: settle 0.9s var(--ease) both;
+}
+
+@keyframes settle {
+  from {
+    opacity: 0;
+    transform: rotate(14deg) scale(0.85);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+  }
+}
+
+.static {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo {
+    animation: none;
+  }
+}

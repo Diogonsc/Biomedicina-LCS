@@ -1,0 +1,106 @@
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+.inner {
+  max-width: var(--container);
+  margin-inline: auto;
+  padding: 8px var(--gutter);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.brandLogo {
+  display: block;
+  width: 52px;
+  flex-shrink: 0;
+}
+
+.abbr {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  color: var(--oxblood);
+}
+
+/* Links desktop */
+.links {
+  display: none;
+  gap: 32px;
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.links a {
+  color: var(--navy);
+  opacity: 0.75;
+  padding-bottom: 3px;
+  border-bottom: 1px solid transparent;
+  transition: opacity 0.2s;
+}
+
+.links a:hover {
+  opacity: 1;
+  border-color: var(--oxblood);
+}
+
+/* Botão hambúrguer */
+.toggle {
+  display: inline-flex;
+  color: var(--navy);
+}
+
+/* Menu mobile — sobreposto, não empurra o conteúdo */
+.mobile {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  flex-direction: column;
+  gap: 14px;
+  padding: 12px var(--gutter) 20px;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 14px 24px -16px rgba(18, 29, 39, 0.35);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.mobile.open {
+  display: flex;
+}
+
+.mobile a {
+  color: var(--navy);
+  opacity: 0.85;
+}
+
+@media (min-width: 720px) {
+  .links {
+    display: flex;
+  }
+
+  .toggle,
+  .mobile {
+    display: none;
+  }
+}

@@ -1,0 +1,41 @@
+.steps {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.step {
+  border-top: 2px solid var(--navy);
+  padding-top: 16px;
+}
+
+.num {
+  font-family: var(--font-mono);
+  display: block;
+  font-size: 13px;
+  color: var(--oxblood);
+  margin-bottom: 10px;
+}
+
+.step h3 {
+  font-size: 16px;
+  color: var(--navy-deep);
+  margin-bottom: 8px;
+}
+
+.step p {
+  font-size: 13.5px;
+  color: #4a5560;
+}
+
+@media (min-width: 520px) {
+  .steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 860px) {
+  .steps {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

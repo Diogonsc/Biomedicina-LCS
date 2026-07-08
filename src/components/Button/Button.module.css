@@ -1,0 +1,39 @@
+.btn {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 13px 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  border: 1px solid var(--navy);
+  transition:
+    background 0.2s,
+    color 0.2s,
+    transform 0.2s;
+}
+
+.solid {
+  background: var(--navy);
+  color: var(--paper);
+}
+
+.solid:hover {
+  background: var(--oxblood);
+  border-color: var(--oxblood);
+  transform: translateY(-1px);
+}
+
+.ghost {
+  background: transparent;
+  color: var(--navy);
+}
+
+.ghost:hover {
+  background: var(--navy);
+  color: var(--paper);
+  transform: translateY(-1px);
+}

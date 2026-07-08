@@ -1,0 +1,18 @@
+.header {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: clamp(24px, 5vw, 34px);
+}
+
+.num {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--oxblood);
+  flex-shrink: 0;
+}
+
+.title {
+  font-size: clamp(21px, 4vw, 26px);
+  color: var(--navy-deep);
+}

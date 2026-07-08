@@ -1,0 +1,8 @@
+.section {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-block: clamp(40px, 7vw, 54px);
+  padding-inline: var(--gutter);
+  border-top: 1px solid var(--line);
+}
