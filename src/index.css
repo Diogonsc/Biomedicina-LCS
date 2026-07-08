@@ -26,6 +26,7 @@
   /* Layout */
   --container: 1240px;
   --gutter: clamp(20px, 5vw, 28px);
+  --nav-h: 68px;
 
   /* Transições */
   --ease: cubic-bezier(0.2, 0.8, 0.2, 1);

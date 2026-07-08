@@ -1,18 +1,23 @@
 .hero {
   position: relative;
   overflow: hidden;
+  min-height: calc(100svh - var(--nav-h));
   max-width: var(--container);
   margin-inline: auto;
-  padding: clamp(40px, 8vw, 64px) var(--gutter) clamp(40px, 7vw, 56px);
+  padding: clamp(32px, 6vw, 48px) var(--gutter);
   display: grid;
   grid-template-columns: 1fr;
   gap: 36px;
-  align-items: start;
 }
 
+/* Mobile: distribui o conteúdo em três zonas (topo, centro, base). */
 .content {
   position: relative;
   z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
 }
 
 .meta {
@@ -21,7 +26,6 @@
   color: var(--sage);
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  margin-bottom: 28px;
   display: flex;
   flex-wrap: wrap;
   gap: 8px 24px;
@@ -50,7 +54,6 @@
 }
 
 .cta {
-  margin-top: 30px;
   display: flex;
   flex-direction: column;
   gap: 14px;
@@ -76,9 +79,16 @@
 
 @media (min-width: 720px) {
   .hero {
+    min-height: 0;
+    padding: clamp(40px, 8vw, 64px) var(--gutter) clamp(40px, 7vw, 56px);
     grid-template-columns: 1fr auto;
     gap: 48px;
     align-items: center;
+  }
+
+  /* Desktop: volta ao fluxo normal (sem distribuição vertical). */
+  .content {
+    display: block;
   }
 
   .meta {
@@ -90,6 +100,7 @@
   .cta {
     flex-direction: row;
     flex-wrap: wrap;
+    margin-top: 30px;
   }
 
   .cta a {

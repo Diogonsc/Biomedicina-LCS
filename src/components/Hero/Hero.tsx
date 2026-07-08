@@ -14,9 +14,11 @@ export function Hero() {
           <span>{PROFILE.location}</span>
         </div>
 
-        <p className={styles.eyebrow}>{PROFILE.role}</p>
-        <h1 className={styles.title}>{PROFILE.name}</h1>
-        <p className={styles.lede}>{PROFILE.lede}</p>
+        <div className={styles.middle}>
+          <p className={styles.eyebrow}>{PROFILE.role}</p>
+          <h1 className={styles.title}>{PROFILE.name}</h1>
+          <p className={styles.lede}>{PROFILE.lede}</p>
+        </div>
 
         <div className={styles.cta}>
           <Button as="a" href="#contratacao" variant="solid">
